@@ -14,7 +14,7 @@ const Dashboard = () => {
   const nextEvent = sortedEvents[0];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-pink-50 to-pink-100 p-6">
+    <div className="min-h-screen bg-linear-to-b from-pink-50 to-pink-100 p-6">
       {/* Welcome Hero */}
       <div className="text-center mb-8">
         <h1 className="text-4xl md:text-5xl font-extrabold text-pink-600">

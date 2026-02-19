@@ -24,7 +24,7 @@ const EventCard = ({ event }: Props) => {
   );
   const [textMode, setTextMode] = useState<"custom" | "ai">("custom");
   const [customText, setCustomText] = useState(event.customText || "");
-  const [aiText, setAiText] = useState(event.aiText || "");
+  //const [aiText, setAiText] = useState(event.aiText || "");
   const [picturePreview, setPicturePreview] = useState(event.picture || "");
 
   // Image upload handler
@@ -40,15 +40,16 @@ const EventCard = ({ event }: Props) => {
     }
   };
 
-  // Handle AI text generation callback
+  /** 
   const handleAiTextChange = (text: string) => {
     setAiText(text);
     updateEvent({ ...event, aiText: text });
   };
+  */
 
   // Render layout
   const renderLayout = () => {
-    const displayedText = textMode === "custom" ? customText : aiText;
+    //   const displayedText = textMode === "custom" ? customText : aiText;
 
     switch (selectedLayout) {
       case "topImage":
